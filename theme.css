@@ -1,0 +1,56 @@
+:root {
+
+    /* Background Colors */
+    --bg-primary-color: rgb(8, 8, 8);
+    --bg-secondary-color: rgb(34, 34, 34);
+    --bg-active-color: rgb(233, 233, 233);
+
+    /* Buttons */
+    --btn-primary-color: rgb(250, 235, 215);
+    --btn-reset-color: rgb(177, 26, 26);
+    --btn-download-color: rgb(12, 134, 12);
+
+    /* Text Colors */
+    --text-primary-color: rgb(237, 237, 237);
+    --text-secondary-color: rgb(200, 200, 200);
+    --text-tertiary-color: rgb(150, 150, 150);
+    --text-active-color: rgb(24, 24, 24);
+
+
+
+    /* Paddings */
+    --padding-sm: 0.5rem;
+    --padding-med: 1rem;
+    --padding-lg: 1.5rem;
+    --padding-xl: 2rem;
+    --padding-2xl: 3rem;
+
+    /* Margins */
+    --margin-sm: 0.5rem;
+    --margin-med: 1rem;
+    --margin-lg: 1.5rem;
+    --margin-xl: 2rem;
+    --margin-2xl: 3rem;
+
+    /* Gutter */
+    --gutter-sm: 0.5rem;
+    --gutter-med: 1rem;
+    --gutter-lg: 1.5rem;
+    --gutter-xl: 2rem;
+    --gutter-2xl: 3rem;
+
+    /* Font Sizes */
+    --font-size-sm: 0.875rem;
+    --font-size-med: 1rem;
+    --font-size-lg: 1.125rem;
+    --font-size-xl: 1.25rem;
+    --font-size-2xl: 1.5rem;
+
+    /* Border Radius */
+    --border-radius-sm: 0.2rem;
+    --border-radius-med: 0.25rem;
+    --border-radius-lg: 0.3rem;
+    --border-radius-xl: 0.4rem;
+    --border-radius-2xl: 0.5rem;
+
+}
